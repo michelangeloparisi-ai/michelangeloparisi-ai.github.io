@@ -15,10 +15,12 @@
 @font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(font/barlow-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Semi Condensed';font-weight:500;font-display:swap;src:url(font/barlow-semi-condensed-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-display:swap;src:url(font/barlow-semi-condensed-latin-600-normal.woff2) format('woff2')}
-body{margin:0;background:#F3F5F4}
-a{color:#15222B}a:hover{color:#B3261E}
-.pdf:hover{background:#F3F5F4;color:#15222B !important}
-a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
+html{background:#08173A}
+body{margin:0}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(costa.webp) 75% 50%/max(100vmin,600px) no-repeat;opacity:.3}
+a{color:#EAF1FA}a:hover{color:#FF8F73}
+.pdf:hover{background:#EAF1FA;color:#0A1B3D !important}
+a:focus-visible{outline:2px solid #FF8F73;outline-offset:3px}
 .opere{border-collapse:separate;border-spacing:0;overflow:clip}
 .opere tbody tr:last-child td,.opere tbody tr:last-child th{border-bottom:0}
 .vib{transform-origin:0 0;animation:vib 1.1s ease-in-out infinite alternate}
@@ -28,17 +30,17 @@ a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
 .opere{min-width:0 !important}
 .opere thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .opere,.opere tbody,.opere tr,.opere td,.opere th{display:block}
-.opere tr{padding:14px 16px;border-bottom:1px solid #A9B4BA}
+.opere tr{padding:14px 16px;border-bottom:1px solid #3D568A}
 .opere tbody tr:last-child{border-bottom:0}
 .opere tbody td,.opere tbody th{padding:0 0 2px !important;border:0 !important;width:auto !important}
 }
 </style>
 </head>
 <body>
-<div style="background: #F3F5F4; color: #15222B; font-family: Barlow, 'Segoe UI', Arial, sans-serif; font-size: 18px; line-height: 1.55; padding: clamp(10px, 1.6vw, 20px); box-sizing: border-box">
-<div style="border: 2px solid #15222B; max-width: 1440px; margin: 0 auto; box-sizing: border-box">
+<div style="color: #EAF1FA; font-family: Barlow, 'Segoe UI', Arial, sans-serif; font-size: 18px; line-height: 1.55; padding: clamp(10px, 1.6vw, 20px); box-sizing: border-box">
+<div style="border: 2px solid #EAF1FA; max-width: 1440px; margin: 0 auto; box-sizing: border-box">
 
-<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 28px; padding: 8px clamp(18px, 4vw, 56px); border-bottom: 1px solid #15222B; font-size: 16px; font-weight: 500">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 28px; padding: 8px clamp(18px, 4vw, 56px); border-bottom: 1px solid #EAF1FA; font-size: 16px; font-weight: 500">
 <nav aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 0 26px">
 <a href="#attivita" style="text-decoration: none; min-height: 44px; display: flex; align-items: center">Practice</a>
 <a href="#opere" style="text-decoration: none; min-height: 44px; display: flex; align-items: center">Projects</a>
@@ -56,24 +58,24 @@ a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
 </div>
 <figure style="flex: 1 1 480px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
 <svg viewBox="0 0 660 326" role="img" aria-label="Dimensioned triangular truss: the three bars of the central loop vibrate while the joints stay almost still" style="width: 100%; height: auto; display: block">
-<g stroke="#B3261E" stroke-width="1" stroke-dasharray="14 4 3 4"><path d="M50 44V262M230 44V262M410 44V262M590 44V262"></path></g>
-<g stroke="#15222B" stroke-width="4" fill="none" stroke-linecap="round"><path d="M50 230H230M410 230H590M140 74H500M50 230L140 74L230 230M410 230L500 74L590 230"></path></g>
-<path d="M230 230L320 74L410 230Z" fill="none" stroke="#15222B" stroke-width="1.5" stroke-dasharray="6 5"></path>
-<g fill="none" stroke="#B3261E" stroke-width="4" stroke-linecap="round">
+<g stroke="#FF8F73" stroke-width="1" stroke-dasharray="14 4 3 4"><path d="M50 44V262M230 44V262M410 44V262M590 44V262"></path></g>
+<g stroke="#EAF1FA" stroke-width="4" fill="none" stroke-linecap="round"><path d="M50 230H230M410 230H590M140 74H500M50 230L140 74L230 230M410 230L500 74L590 230"></path></g>
+<path d="M230 230L320 74L410 230Z" fill="none" stroke="#EAF1FA" stroke-width="1.5" stroke-dasharray="6 5"></path>
+<g fill="none" stroke="#FF8F73" stroke-width="4" stroke-linecap="round">
 <g transform="translate(230 230) rotate(-60)"><path class="vib" d="M0 0L10 -1L20 -3.7L30 -7.6L40 -11.9L50 -16.3L60 -20.2L70 -23.3L80 -25.3L90 -26L100 -25.3L110 -23.3L120 -20.2L130 -16.3L140 -11.9L150 -7.6L160 -3.7L170 -1L180 0"></path></g>
 <g transform="translate(320 74) rotate(60)"><path class="vib" d="M0 0L10 -1L20 -3.7L30 -7.6L40 -11.9L50 -16.3L60 -20.2L70 -23.3L80 -25.3L90 -26L100 -25.3L110 -23.3L120 -20.2L130 -16.3L140 -11.9L150 -7.6L160 -3.7L170 -1L180 0"></path></g>
 <g transform="translate(410 230) rotate(180)"><path class="vib" d="M0 0L10 -1L20 -3.7L30 -7.6L40 -11.9L50 -16.3L60 -20.2L70 -23.3L80 -25.3L90 -26L100 -25.3L110 -23.3L120 -20.2L130 -16.3L140 -11.9L150 -7.6L160 -3.7L170 -1L180 0"></path></g>
 </g>
-<g fill="#F3F5F4" stroke="#15222B" stroke-width="3"><path d="M50 233L36 254H64Z"></path><path d="M590 233L576 250H604Z"></path><path d="M572 256H608" fill="none"></path><circle cx="50" cy="230" r="7"></circle><circle cx="230" cy="230" r="7"></circle><circle cx="410" cy="230" r="7"></circle><circle cx="590" cy="230" r="7"></circle><circle cx="140" cy="74" r="7"></circle><circle cx="320" cy="74" r="7"></circle><circle cx="500" cy="74" r="7"></circle></g>
-<g fill="#F3F5F4" stroke="#B3261E" stroke-width="1.5"><circle cx="50" cy="26" r="17"></circle><circle cx="230" cy="26" r="17"></circle><circle cx="410" cy="26" r="17"></circle><circle cx="590" cy="26" r="17"></circle></g>
-<g stroke="#15222B" stroke-width="1.2"><path d="M42 306H598M50 296V312M230 296V312M410 296V312M590 296V312M44 312L56 300M224 312L236 300M404 312L416 300M584 312L596 300"></path><path d="M636 66V238M510 74H644M600 230H644M630 80L642 68M630 236L642 224"></path></g>
-<g fill="#15222B" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="21" font-weight="500" text-anchor="middle"><text x="50" y="33">1</text><text x="230" y="33">2</text><text x="410" y="33">3</text><text x="590" y="33">4</text><text x="140" y="298">L</text><text x="320" y="298">L</text><text x="500" y="298">L</text><text transform="translate(628 152) rotate(-90)">0.87 L</text></g>
+<g fill="#08173A" stroke="#EAF1FA" stroke-width="3"><path d="M50 233L36 254H64Z"></path><path d="M590 233L576 250H604Z"></path><path d="M572 256H608" fill="none"></path><circle cx="50" cy="230" r="7"></circle><circle cx="230" cy="230" r="7"></circle><circle cx="410" cy="230" r="7"></circle><circle cx="590" cy="230" r="7"></circle><circle cx="140" cy="74" r="7"></circle><circle cx="320" cy="74" r="7"></circle><circle cx="500" cy="74" r="7"></circle></g>
+<g fill="#08173A" stroke="#FF8F73" stroke-width="1.5"><circle cx="50" cy="26" r="17"></circle><circle cx="230" cy="26" r="17"></circle><circle cx="410" cy="26" r="17"></circle><circle cx="590" cy="26" r="17"></circle></g>
+<g stroke="#EAF1FA" stroke-width="1.2"><path d="M42 306H598M50 296V312M230 296V312M410 296V312M590 296V312M44 312L56 300M224 312L236 300M404 312L416 300M584 312L596 300"></path><path d="M636 66V238M510 74H644M600 230H644M630 80L642 68M630 236L642 224"></path></g>
+<g fill="#EAF1FA" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="21" font-weight="500" text-anchor="middle"><text x="50" y="33">1</text><text x="230" y="33">2</text><text x="410" y="33">3</text><text x="590" y="33">4</text><text x="140" y="298">L</text><text x="320" y="298">L</text><text x="500" y="298">L</text><text transform="translate(628 152) rotate(-90)">0.87 L</text></g>
 </svg>
-<figcaption style="font-size: 16px; line-height: 1.45; color: #4B5B66; max-width: 36em">A localized mode: the joints stay almost still while the three bars of the loop vibrate. Diagram with exaggerated displacements.</figcaption>
+<figcaption style="font-size: 16px; line-height: 1.45; color: #A9BBD6; max-width: 36em">A localized mode: the joints stay almost still while the three bars of the loop vibrate. Diagram with exaggerated displacements.</figcaption>
 </figure>
 </section>
 
-<section id="attivita" style="border-top: 1px solid #15222B; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 32px">
+<section id="attivita" style="border-top: 1px solid #EAF1FA; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 32px">
 <h2 style="margin: 0; font-family: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1">What I work on</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 32px 56px">
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.25">Existing buildings</h3><p style="margin: 0; max-width: 34em; text-wrap: pretty">Seismic vulnerability, safety assessment, strengthening and retrofit, including FRP and FRCM composites.</p></div>
@@ -83,61 +85,61 @@ a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
 </div>
 </section>
 
-<section id="opere" style="border-top: 1px solid #15222B; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 24px">
+<section id="opere" style="border-top: 1px solid #EAF1FA; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0; font-family: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1">Selected projects</h2>
 <h3 style="margin: 12px 0 0; font-size: 22px; font-weight: 600; line-height: 1.25">At the Polytechnic University of Bari</h3>
 <div style="overflow-x: auto">
-<table class="opere" style="width: 100%; min-width: 760px; border: 1px solid #15222B; font-size: 17px; line-height: 1.4; text-align: left">
+<table class="opere" style="width: 100%; min-width: 760px; border: 1px solid #EAF1FA; font-size: 17px; line-height: 1.4; text-align: left">
 <thead><tr>
-<th scope="col" style="width: 13%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Year</th>
-<th scope="col" style="width: 41%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Project</th>
-<th scope="col" style="width: 18%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Place</th>
-<th scope="col" style="width: 28%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Role</th>
+<th scope="col" style="width: 13%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Year</th>
+<th scope="col" style="width: 41%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Project</th>
+<th scope="col" style="width: 18%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Place</th>
+<th scope="col" style="width: 28%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Role</th>
 </tr></thead>
 <tbody>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; color: #B3261E; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Demolition and reconstruction of the Celso Ulpiani building</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural acceptance testing</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; color: #B3261E; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Offices on a steel mezzanine in the hydraulic models laboratory</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Design and site supervision</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; color: #B3261E; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Poli Bridge, steel footbridge between the library and Architecture</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Project manager (RUP)</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2024 – 2026</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Agrifood Hub, restoration of the former Basile mill and pasta factory, €5.8 million</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Corato (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Site supervision and construction safety</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2024 – 2026</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Concession for energy, maintenance, cleaning and reception services</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Contract performance management</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2024</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Magrone barracks, the Innovation Park</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Feasibility study, structural part</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; color: #FF8F73; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Demolition and reconstruction of the Celso Ulpiani building</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural acceptance testing</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; color: #FF8F73; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Offices on a steel mezzanine in the hydraulic models laboratory</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Design and site supervision</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; color: #FF8F73; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Poli Bridge, steel footbridge between the library and Architecture</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Project manager (RUP)</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2024 – 2026</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Agrifood Hub, restoration of the former Basile mill and pasta factory, €5.8 million</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Corato (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Site supervision and construction safety</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2024 – 2026</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Concession for energy, maintenance, cleaning and reception services</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Contract performance management</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2024</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Magrone barracks, the Innovation Park</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Feasibility study, structural part</td></tr>
 </tbody>
 </table>
 </div>
 <h3 style="margin: 12px 0 0; font-size: 22px; font-weight: 600; line-height: 1.25">Authorized acceptance testing and private practice</h3>
 <div style="overflow-x: auto">
-<table class="opere" style="width: 100%; min-width: 760px; border: 1px solid #15222B; font-size: 17px; line-height: 1.4; text-align: left">
+<table class="opere" style="width: 100%; min-width: 760px; border: 1px solid #EAF1FA; font-size: 17px; line-height: 1.4; text-align: left">
 <thead><tr>
-<th scope="col" style="width: 13%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Year</th>
-<th scope="col" style="width: 41%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Project</th>
-<th scope="col" style="width: 18%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Place</th>
-<th scope="col" style="width: 28%; padding: 12px 16px; border-bottom: 2px solid #15222B; font-weight: 600">Role</th>
+<th scope="col" style="width: 13%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Year</th>
+<th scope="col" style="width: 41%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Project</th>
+<th scope="col" style="width: 18%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Place</th>
+<th scope="col" style="width: 28%; padding: 12px 16px; border-bottom: 2px solid #EAF1FA; font-weight: 600">Role</th>
 </tr></thead>
 <tbody>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2027 – 2029</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Restoration of the Botanical Garden, University of Parma</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Parma</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Acceptance testing of building services</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; color: #B3261E; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Upgrade of the bridge on provincial road S.P. 6, km 4+000</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Laterza (TA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural acceptance testing</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2024</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Buildings of the Bari Costa Sud coastal park, lot 5</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural design</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2023</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">“Giovanni Bovio” early childhood centre, EU recovery plan</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Ruvo di Puglia (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Detailed design, in a joint team</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2021 – 2023</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">“Baden Powell” urban park of Mezzogiorno</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Molfetta (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural and administrative acceptance</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2019</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Seismic vulnerability of the Guardia di Finanza barracks</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Manfredonia (FG)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Numerical analysis and interpretation of results</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2018</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Seismic upgrade of the IKEA store, works worth about €2 million</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Afragola (NA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural acceptance testing during construction</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2016</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Seismic retrofit of a hangar at the Maristaer naval air station</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Grottaglie (TA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural design</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2014</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Strengthening of three steel hoist towers, ILVA steelworks</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Taranto</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural analysis and checks</td></tr>
-<tr><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">2009</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top; font-weight: 600">Sports centre with three indoor pools</th><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Bisceglie (BT)</td><td style="padding: 14px 16px; border-bottom: 1px solid #A9B4BA; vertical-align: top">Structural design and analysis</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2027 – 2029</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Restoration of the Botanical Garden, University of Parma</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Parma</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Acceptance testing of building services</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; color: #FF8F73; font-weight: 600">Ongoing</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Upgrade of the bridge on provincial road S.P. 6, km 4+000</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Laterza (TA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural acceptance testing</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2024</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Buildings of the Bari Costa Sud coastal park, lot 5</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bari</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural design</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2023</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">“Giovanni Bovio” early childhood centre, EU recovery plan</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Ruvo di Puglia (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Detailed design, in a joint team</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2021 – 2023</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">“Baden Powell” urban park of Mezzogiorno</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Molfetta (BA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural and administrative acceptance</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2019</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Seismic vulnerability of the Guardia di Finanza barracks</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Manfredonia (FG)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Numerical analysis and interpretation of results</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2018</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Seismic upgrade of the IKEA store, works worth about €2 million</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Afragola (NA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural acceptance testing during construction</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2016</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Seismic retrofit of a hangar at the Maristaer naval air station</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Grottaglie (TA)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural design</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2014</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Strengthening of three steel hoist towers, ILVA steelworks</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Taranto</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural analysis and checks</td></tr>
+<tr><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">2009</td><th scope="row" style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top; font-weight: 600">Sports centre with three indoor pools</th><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Bisceglie (BT)</td><td style="padding: 14px 16px; border-bottom: 1px solid #3D568A; vertical-align: top">Structural design and analysis</td></tr>
 </tbody>
 </table>
 </div>
 <p style="margin: 0; max-width: 40em; text-wrap: pretty">After the earthquakes in Abruzzo (2009), Emilia-Romagna (2012) and Lazio-Abruzzo (2016) I led an assessment team checking whether buildings were safe to use.</p>
 </section>
 
-<section id="documenti" style="border-top: 1px solid #15222B; background: #15222B; color: #F3F5F4; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 32px">
+<section id="documenti" style="border-top: 1px solid #EAF1FA; background: rgba(20,46,96,.82); color: #EAF1FA; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 32px">
 <h2 style="margin: 0; font-family: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1">Papers and books</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 44px 56px">
 <article style="display: flex; flex-direction: column; gap: 12px">
 <h3 lang="en" style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25; text-wrap: balance">Counting localized modes in slender beam lattices: a loop rule</h3>
 <p style="margin: 0; max-width: 34em; text-wrap: pretty">Slender beam lattices have vibration modes in which the bars move while the joints stay almost still. The paper shows how many there are and how far they lie from the clamped-beam frequency.</p>
 <p style="margin: 0; max-width: 34em; color: #C3CDD2">2026, 18 pages, CC BY 4.0 licence. Not peer reviewed. Produced with the help of an AI assistant.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px"><a class="pdf" href="documenti/modi_di_maglia.pdf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid #F3F5F4; color: #F3F5F4; text-decoration: none; font-weight: 600">PDF in Italian</a><a class="pdf" href="documenti/loop_modes.pdf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid #F3F5F4; color: #F3F5F4; text-decoration: none; font-weight: 600">PDF in English</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px"><a class="pdf" href="documenti/modi_di_maglia.pdf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid #EAF1FA; color: #EAF1FA; text-decoration: none; font-weight: 600">PDF in Italian</a><a class="pdf" href="documenti/loop_modes.pdf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid #EAF1FA; color: #EAF1FA; text-decoration: none; font-weight: 600">PDF in English</a></div>
 </article>
 <article style="display: flex; flex-direction: column; gap: 12px">
 <h3 lang="it" style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25; text-wrap: balance">Scienza delle Costruzioni</h3>
@@ -147,10 +149,10 @@ a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
 </div>
 </section>
 
-<section id="ricerca" style="border-bottom: 1px solid #15222B; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 20px">
+<section id="ricerca" style="border-bottom: 1px solid #EAF1FA; padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-family: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1">Artificial intelligence</h2>
 <p style="margin: 0; max-width: 40em; text-wrap: pretty">I am taking the second-level Master in Artificial Intelligence and Data Science: statistical analysis, deep learning, generative models, visual analytics. I want to bring these tools into structural analysis while keeping results under control, and to understand the geometry beneath neural networks.</p>
-<p style="margin: 0; max-width: 40em; color: #4B5B66">Polytechnic University and University of Bari, in progress until May 2027.</p>
+<p style="margin: 0; max-width: 40em; color: #A9BBD6">Polytechnic University and University of Bari, in progress until May 2027.</p>
 </section>
 
 <section id="percorso" style="padding: clamp(36px, 5vw, 68px) clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 28px">
@@ -164,14 +166,14 @@ a:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
 </ol>
 </section>
 
-<footer id="contatti" style="border-top: 2px solid #15222B; display: flex; flex-wrap: wrap">
+<footer id="contatti" style="border-top: 2px solid #EAF1FA; display: flex; flex-wrap: wrap">
 <div style="flex: 1 1 380px; min-width: 0; padding: 28px clamp(18px, 4vw, 56px); display: flex; flex-direction: column; gap: 6px; box-sizing: border-box">
 <h2 style="margin: 0; font-family: 'Barlow Semi Condensed', 'Arial Narrow', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1">Contact</h2>
 <p style="margin: 6px 0 0; max-width: 28em">Michelangelo Parisi<br>Polytechnic University of Bari, Division of Strategic Built Environment Development</p>
 </div>
-<div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 1px; background: #15222B; outline: 1px solid #15222B">
-<div style="background: #F3F5F4; padding: 24px 28px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; color: #4B5B66">Email</span><a href="mailto:michelangelo.parisi@poliba.it" style="font-size: 19px; font-weight: 600; overflow-wrap: anywhere; min-height: 44px; display: flex; align-items: center">michelangelo.parisi@poliba.it</a></div>
-<div style="background: #F3F5F4; padding: 24px 28px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; color: #4B5B66">Phone, office</span><a href="tel:+390805962596" style="font-size: 19px; font-weight: 600; min-height: 44px; display: flex; align-items: center">+39 080 596 2596</a></div>
+<div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 1px; background: #EAF1FA; outline: 1px solid #EAF1FA">
+<div style="background: #EAF1FA; padding: 24px 28px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; color: #A9BBD6">Email</span><a href="mailto:michelangelo.parisi@poliba.it" style="font-size: 19px; font-weight: 600; overflow-wrap: anywhere; min-height: 44px; display: flex; align-items: center">michelangelo.parisi@poliba.it</a></div>
+<div style="background: #EAF1FA; padding: 24px 28px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; color: #A9BBD6">Phone, office</span><a href="tel:+390805962596" style="font-size: 19px; font-weight: 600; min-height: 44px; display: flex; align-items: center">+39 080 596 2596</a></div>
 </div>
 </footer>
 
